@@ -1,0 +1,6 @@
+@BooksAPI_Microservice_DAY_25_HostAddress = http://localhost:5033
+
+GET {{BooksAPI_Microservice_DAY_25_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
